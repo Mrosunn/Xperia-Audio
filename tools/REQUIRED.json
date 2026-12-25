@@ -1,0 +1,13 @@
+{
+  "local": [
+    {
+      "level": 0,
+      "method": 0,
+      "name": "lib/arm64-v8a/libxperia_direct.so",
+      "payload": "2d07ab3396f364b14ad345b19539450d43a82fe6d53d89854c8bdd90307e9be8",
+      "sha256": "2d07ab3396f364b14ad345b19539450d43a82fe6d53d89854c8bdd90307e9be8"
+    }
+  ],
+  "name": "XperiaAudio-0.2.34.apk",
+  "sha256": "2716f515cd2987417c2661431ac059eacff676069326f03ae98c5232ba3e3819"
+}

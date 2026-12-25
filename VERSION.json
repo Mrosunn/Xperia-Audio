@@ -1,0 +1,14 @@
+{
+  "android": 13,
+  "assets": {
+    "SHA256SUMS": "7dc7efc6cbace3fc092db63d19be302856676051717232c831a7bdc19784dd8a",
+    "Xperia-Audio-0.2.34-kit.zip": "9b4961ce3e23d2ae00ca72d2e5b87125a8340475e9019076f21f1cc69bbc5a99",
+    "assemble.py": "6e7278939744e50ccfbd3313f876878d3c2e7a43c12499b1c8dcabcfc71c3d57"
+  },
+  "author": "MroSung",
+  "device": "XQ-BC72",
+  "firmware": "61.2.G.0.72A",
+  "package_id": "local.xperia.audio",
+  "project": "Xperia-Audio",
+  "version": "0.2.34"
+}
